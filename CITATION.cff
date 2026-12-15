@@ -1,0 +1,43 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "倫敦皇家醫師學院行醫執照（1897） / Royal College of Physicians of London, Licence to Practise Medicine, Surgery and Midwifery (1897) — Wellcome Collection, EPH++4:17",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "On 29 April 1897 the Royal College of Physicians of London licensed William Howe Lee to practise medicine, surgery and midwifery. The licence in Wellcome Collection (EPH++4:17) bears the signature of President Samuel Wilks and two columns of signatures from eight examiners. A separate attestation restricts dispensing to the licentiate’s own patients. The document brings together medical examinations, licensing and the boundaries of professional practice in Victorian Britain. The transcription covers the single digitised face in 35 units. Diplomatic and reading-order TXT, JSON, TEI XML and annotation TSV link the text to the source through shared identifiers. Both AI readings were checked against the image. Uncertain readings are marked. No expert review has been performed.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "醫療職業",
+    "Medical Professions",
+    "歷史文書",
+    "Historical Documents",
+    "數位人文",
+    "Digital Humanities",
+    "英國醫學史",
+    "British Medical History",
+    "行醫執照",
+    "Medical Licensing",
+    "醫學教育",
+    "Medical Education",
+    "醫師資格",
+    "Medical Qualifications",
+    "外科史",
+    "History of Surgery",
+    "助產史",
+    "History of Midwifery",
+    "藥學史",
+    "History of Pharmacy",
+    "倫敦",
+    "London"
+  ],
+  "doi": "10.5281/zenodo.25220628",
+  "url": "https://doi.org/10.5281/zenodo.25220628"
+}

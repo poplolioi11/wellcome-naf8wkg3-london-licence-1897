@@ -1,0 +1,938 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "倫敦皇家醫師學院行醫執照（1897） / Royal College of Physicians of London, Licence to Practise Medicine, Surgery and Midwifery (1897) — Wellcome Collection, EPH++4:17",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "Qualification to practise medicine, surgery, and midwifery : I ... president of the Royal College of Physicians of London, with the consent of the fellows of the same college, have, under the authority given to us by Royal Charter and Act of Parliament, granted to ... who has satisfied the College of his proficiency, our licence under the said charter to practise physic including therein the practise of medicine, surgery, and midwifery.",
+    "catalogue": "https://wellcomecollection.org/works/naf8wkg3",
+    "manifest": "https://iiif.wellcomecollection.org/presentation/v2/b20052947",
+    "manifest_sha256": "484ebde5331e62e09c7812e7a74465ed72e7eba7cfb959fb4b9596b99d21fe1b",
+    "institution": "Wellcome Collection",
+    "shelfmark": "EPH++4:17; b20052947",
+    "language": "en"
+  },
+  "pages": [
+    {
+      "id": "https://iiif.wellcomecollection.org/presentation/b20052947/canvases/B20052947.JP2",
+      "label": "1",
+      "image_sha256": "f66e77167a80674f8271b9e4d256decaf63ac56443c830ca31b88e74ef3bda36",
+      "state": "reviewed",
+      "note": "One arched heading surrounding the arms. The fragmentary lettering at the bottom belongs to the ribbon reviewed separately. Greek capital letters travel from the left ribbon to the right across a central H-shaped character. The final part of the right ribbon was checked at source scale. Handwritten name and qualifications follow the large engraved I. The first entry of the recipient is in paler ink on the lower rule. Six engraved lines give the grant. They start just below the recipient line and end above the separate dating clause. The manuscript hand enters the day and month, then finishes the printed year in words. The final joined pair is preserved with a spacing caveat. The president signs on a dotted guide above the shared heading for the two columns. The faint red circular impression was checked in colour and against a flattened view of its peripheral lettering made from the red channel. The central relief is pictorial. Four left-hand examiner lines. The lower signatures cross earlier descenders. The printed heading is accounted for in the preceding region. Four right-hand examiner signatures. The vertical divider and the long return of the final signature were not read as letters. A separate five-line certification below the signatures includes a repeated manuscript name and a qualification concerning dispensing. Two printed roles share the final baseline with distinct manuscript signatures. The registrar’s signature is underlined.",
+      "columns": [
+        {
+          "id": "p0001-r01-l001",
+          "text": "QUALIFICATION TO PRACTISE MEDICINE, SURGERY, AND MIDWIFERY.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1014,
+            1051,
+            4462,
+            1961
+          ],
+          "region": "arched-inscription"
+        },
+        {
+          "id": "p0001-r02-l001",
+          "text": "Ο ΒΙΟϹ ΒΡΑΧΥϹ Η ΑΕ ΤΕΧΝΙΙ ΜΑΚΡΗ",
+          "layer": "graphic-label",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 16,
+              "end": 18,
+              "reading": "ΑΕ",
+              "reason": "A triangular letter with a short bar. The curved border crosses the feet.",
+              "candidates": [
+                "ΔΕ"
+              ]
+            },
+            {
+              "start": 19,
+              "end": 25,
+              "reading": "ΤΕΧΝΙΙ",
+              "reason": "The two narrow strokes may form one character. Their tops meet the border of the scroll.",
+              "candidates": [
+                "ΤΕΧΝΠ",
+                "ΤΕΧΝΗ"
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "graphic-label",
+          "structural_note": "Greek ribbon motto. C-shaped letters are represented as lunate sigmas. The doubtful forms have not been regularised.",
+          "source_region_bbox": [
+            1952,
+            1294,
+            3448,
+            2328
+          ],
+          "region": "centre-device"
+        },
+        {
+          "id": "p0001-r03-l001",
+          "text": "I Samuel Wilks, M.D., F.R.S.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "The descending comma strokes after the name and degree are just beneath the rule.",
+          "source_region_bbox": [
+            1169,
+            2361,
+            4319,
+            3433
+          ],
+          "region": "form-first-six-lines",
+          "table_cells": {
+            "president": "Samuel Wilks",
+            "qualifications": "M.D., F.R.S."
+          }
+        },
+        {
+          "id": "p0001-r03-l002",
+          "text": "President of the Royal College of Physicians of",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1169,
+            2361,
+            4319,
+            3433
+          ],
+          "region": "form-first-six-lines"
+        },
+        {
+          "id": "p0001-r03-l003",
+          "text": "London, with the consent of the Fellows of the same",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1169,
+            2361,
+            4319,
+            3433
+          ],
+          "region": "form-first-six-lines"
+        },
+        {
+          "id": "p0001-r03-l004",
+          "text": "College, have, under the authority given to us by",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1169,
+            2361,
+            4319,
+            3433
+          ],
+          "region": "form-first-six-lines"
+        },
+        {
+          "id": "p0001-r03-l005",
+          "text": "Royal Charter and Act of Parliament, granted to",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1169,
+            2361,
+            4319,
+            3433
+          ],
+          "region": "form-first-six-lines"
+        },
+        {
+          "id": "p0001-r03-l006",
+          "text": "William Howe Lee",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 8,
+              "end": 12,
+              "reading": "Howe",
+              "candidates": [
+                "Howr"
+              ],
+              "reason": "The last stroke of the middle name curls down here. The enrolment name below provides another form of the same letters."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            1169,
+            2361,
+            4319,
+            3433
+          ],
+          "region": "form-first-six-lines",
+          "table_cells": {
+            "licentiate": "William Howe Lee"
+          },
+          "structural_note": "First manuscript entry of the person licensed."
+        },
+        {
+          "id": "p0001-r04-l001",
+          "text": "who has satisfied the College of his proficiency, our Licence",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1142,
+            3352,
+            4326,
+            4288
+          ],
+          "region": "next-six-lines"
+        },
+        {
+          "id": "p0001-r04-l002",
+          "text": "under the said Charter to practise Physic, including therein",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1142,
+            3352,
+            4326,
+            4288
+          ],
+          "region": "next-six-lines"
+        },
+        {
+          "id": "p0001-r04-l003",
+          "text": "the practice of Medicine, Surgery, and Midwifery, so long",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1142,
+            3352,
+            4326,
+            4288
+          ],
+          "region": "next-six-lines"
+        },
+        {
+          "id": "p0001-r04-l004",
+          "text": "as he shall continue to obey the Statutes, Bye-Laws, and",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1142,
+            3352,
+            4326,
+            4288
+          ],
+          "region": "next-six-lines"
+        },
+        {
+          "id": "p0001-r04-l005",
+          "text": "Regulations of the College relating to Licentiates: in witness",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1142,
+            3352,
+            4326,
+            4288
+          ],
+          "region": "next-six-lines"
+        },
+        {
+          "id": "p0001-r04-l006",
+          "text": "whereof we have this day set our Seal and Signatures.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1142,
+            3352,
+            4326,
+            4288
+          ],
+          "region": "next-six-lines"
+        },
+        {
+          "id": "p0001-r05-l001",
+          "text": "Dated at the College, the Twenty ninth day of April",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            1165,
+            4200,
+            4239,
+            4734
+          ],
+          "region": "three-date-lines",
+          "table_cells": {
+            "day": "Twenty ninth",
+            "month": "April"
+          },
+          "source_segments": [
+            "Dated at the College, the",
+            "Twenty ninth",
+            "day of",
+            "April"
+          ]
+        },
+        {
+          "id": "p0001-r05-l002",
+          "text": "in the year of our Lord, one thousand, eight hundred",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1165,
+            4200,
+            4239,
+            4734
+          ],
+          "region": "three-date-lines"
+        },
+        {
+          "id": "p0001-r05-l003",
+          "text": "and ninety seven",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 4,
+              "end": 16,
+              "reading": "ninety seven",
+              "candidates": [
+                "ninetyseven"
+              ],
+              "reason": "The descender and return from y run continuously into the next word."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            1165,
+            4200,
+            4239,
+            4734
+          ],
+          "region": "three-date-lines",
+          "table_cells": {
+            "year_ending": "ninety seven"
+          },
+          "source_segments": [
+            "and",
+            "ninety seven"
+          ]
+        },
+        {
+          "id": "p0001-r06-l001",
+          "text": "Samuel Wilks President.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2089,
+            4695,
+            3717,
+            5067
+          ],
+          "region": "signature-and-table-heading",
+          "table_cells": {
+            "signature": "Samuel Wilks",
+            "office": "President"
+          }
+        },
+        {
+          "id": "p0001-r06-l002",
+          "text": "EXAMINERS.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            2089,
+            4695,
+            3717,
+            5067
+          ],
+          "region": "signature-and-table-heading"
+        },
+        {
+          "id": "p0001-r07-l001",
+          "text": "SIGILLUM COMMUNE COL. REG. MEDICORUM LONDI□",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 8,
+              "reading": "SIGILLUM",
+              "candidates": [
+                "SIGIL□UM"
+              ],
+              "reason": "Very pale capitals on the upper arc with two closely spaced tall stems."
+            },
+            {
+              "start": 37,
+              "end": 43,
+              "reading": "LONDI□",
+              "candidates": [
+                "LONDIN.",
+                "LONDINI",
+                "LONDON."
+              ],
+              "reason": "The last few vertical impressions are faint and coincide with a change in relief."
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 42,
+              "extent": "unknown",
+              "reason": "End of the inscription on the upper left is too shallow to establish letters or a stop."
+            }
+          ],
+          "marks": [],
+          "source_kind": "paratext",
+          "structural_note": "Latin perimeter of the red seal. The gap at the end does not prescribe a character count.",
+          "source_region_bbox": [
+            4083,
+            4340,
+            4939,
+            5151
+          ],
+          "region": "right-roundel"
+        },
+        {
+          "id": "p0001-r08-l001",
+          "text": "Philip. J. Hensley M.D",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 10,
+              "reading": "Philip. J.",
+              "candidates": [
+                "Philip J.",
+                "Philp. J."
+              ],
+              "reason": "Several overlapping strokes precede the dotted initial and a small low point may be a pen exit."
+            },
+            {
+              "start": 11,
+              "end": 18,
+              "reading": "Hensley",
+              "candidates": [
+                "Hewley"
+              ],
+              "reason": "The linked central strokes and the thin terminal descender are close to the rule."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            1411,
+            4994,
+            2782,
+            5620
+          ],
+          "region": "left-column",
+          "table_cells": {
+            "signature": "Philip. J. Hensley",
+            "qualification": "M.D"
+          }
+        },
+        {
+          "id": "p0001-r08-l002",
+          "text": "Wm. Ewart M.D.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 1,
+              "kind": "superscript",
+              "form": "m",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "The m is raised above a small dark point.",
+          "source_region_bbox": [
+            1411,
+            4994,
+            2782,
+            5620
+          ],
+          "region": "left-column",
+          "table_cells": {
+            "signature": "Wm. Ewart",
+            "qualification": "M.D."
+          }
+        },
+        {
+          "id": "p0001-r08-l003",
+          "text": "Seymour. J. Sharkey M.D",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 11,
+              "reading": "Seymour. J.",
+              "candidates": [
+                "Seymour. J.",
+                "Seymour."
+              ],
+              "reason": "The first word has a series of nearly identical minims followed by a loop that joins the initial stroke of Sharkey."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            1411,
+            4994,
+            2782,
+            5620
+          ],
+          "region": "left-column",
+          "table_cells": {
+            "signature": "Seymour. J. Sharkey",
+            "qualification": "M.D"
+          }
+        },
+        {
+          "id": "p0001-r08-l004",
+          "text": "J. Kingston Fowler MD.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 12,
+              "end": 18,
+              "reading": "Fowler",
+              "reason": "The final strokes meet writing from the preceding line.",
+              "candidates": []
+            },
+            {
+              "start": 19,
+              "end": 22,
+              "reading": "MD.",
+              "reason": "The small ink trace over the joined letters may be punctuation.",
+              "candidates": [
+                "M.D."
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "A long double underline sweeps back under the surname.",
+          "source_region_bbox": [
+            1411,
+            4994,
+            2782,
+            5620
+          ],
+          "region": "left-column",
+          "table_cells": {
+            "signature": "J. Kingston Fowler",
+            "qualification": "MD."
+          }
+        },
+        {
+          "id": "p0001-r09-l001",
+          "text": "J. Watt Black M.D.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2694,
+            4994,
+            4285,
+            5658
+          ],
+          "region": "right-column",
+          "table_cells": {
+            "signature": "J. Watt Black",
+            "qualification": "M.D."
+          }
+        },
+        {
+          "id": "p0001-r09-l002",
+          "text": "Peter Horrocks MD",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 6,
+              "end": 14,
+              "reading": "Horrocks",
+              "candidates": [
+                "Horrock"
+              ],
+              "reason": "A very long almost horizontal joining stroke reduces the two central letters to small hooks."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2694,
+            4994,
+            4285,
+            5658
+          ],
+          "region": "right-column",
+          "table_cells": {
+            "signature": "Peter Horrocks",
+            "qualification": "MD"
+          }
+        },
+        {
+          "id": "p0001-r09-l003",
+          "text": "M Dakin M.D.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 7,
+              "reading": "M Dakin",
+              "candidates": [
+                "W Dakin",
+                "M Dalin"
+              ],
+              "reason": "The opening angular initial has three high strokes and the rest of the name is compressed beneath an isolated high dash."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2694,
+            4994,
+            4285,
+            5658
+          ],
+          "region": "right-column",
+          "table_cells": {
+            "signature": "M Dakin",
+            "qualification": "M.D."
+          }
+        },
+        {
+          "id": "p0001-r09-l004",
+          "text": "Amand Routh MD",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 5,
+              "reading": "Amand",
+              "candidates": [
+                "Aman□"
+              ],
+              "reason": "The low connected strokes after the first capital do not rise to the same height."
+            },
+            {
+              "start": 12,
+              "end": 14,
+              "reading": "MD",
+              "candidates": [
+                "md"
+              ],
+              "reason": "Both terminal initials run into one long angular flourish."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2694,
+            4994,
+            4285,
+            5658
+          ],
+          "region": "right-column",
+          "table_cells": {
+            "signature": "Amand Routh",
+            "qualification": "MD"
+          }
+        },
+        {
+          "id": "p0001-r10-l001",
+          "text": "I Certify that William Howe Lee to whom this Licence has",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            1135,
+            5694,
+            4428,
+            6293
+          ],
+          "region": "lower-paragraph",
+          "table_cells": {
+            "licentiate": "William Howe Lee"
+          },
+          "source_segments": [
+            "I Certify that",
+            "William Howe Lee",
+            "to whom this Licence has"
+          ]
+        },
+        {
+          "id": "p0001-r10-l002",
+          "text": "been granted by the College, and whose Signature is subjoined, has been duly admitted",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1135,
+            5694,
+            4428,
+            6293
+          ],
+          "region": "lower-paragraph"
+        },
+        {
+          "id": "p0001-r10-l003",
+          "text": "to practise Physic as a Licentiate of the College, and that such Licence is a Legal authority",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1135,
+            5694,
+            4428,
+            6293
+          ],
+          "region": "lower-paragraph"
+        },
+        {
+          "id": "p0001-r10-l004",
+          "text": "to him to practise Medicine, Surgery, and Midwifery, and to dispense Medicines, but only",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1135,
+            5694,
+            4428,
+            6293
+          ],
+          "region": "lower-paragraph"
+        },
+        {
+          "id": "p0001-r10-l005",
+          "text": "to those who are his own patients.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1135,
+            5694,
+            4428,
+            6293
+          ],
+          "region": "lower-paragraph"
+        },
+        {
+          "id": "p0001-r11-l001",
+          "text": "Licentiate William Howe Lee.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 19,
+              "end": 23,
+              "reading": "Howe",
+              "candidates": [
+                "Howr"
+              ],
+              "reason": "A short angular last stroke is followed by a hook down to the baseline."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            1010,
+            6289,
+            4644,
+            6626
+          ],
+          "region": "bottom-pair",
+          "table_cells": {
+            "office": "Licentiate",
+            "signature": "William Howe Lee."
+          }
+        },
+        {
+          "id": "p0001-r11-l002",
+          "text": "Registrar Edwd. Liveing. MD.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 16,
+              "end": 28,
+              "reading": "Liveing. MD.",
+              "candidates": [
+                "Liveing MD.",
+                "Liveing M.D."
+              ],
+              "reason": "A point is close to the underline and a small mark at the far right is raised above the dotted rule."
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 13,
+              "kind": "superscript",
+              "form": "d",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "The d of the first abbreviation is raised. The surname is underlined.",
+          "source_region_bbox": [
+            1010,
+            6289,
+            4644,
+            6626
+          ],
+          "region": "bottom-pair",
+          "table_cells": {
+            "office": "Registrar",
+            "signature": "Edwd. Liveing.",
+            "qualification": "MD."
+          }
+        }
+      ]
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25220628",
+  "concept_doi": "10.5281/zenodo.25220627"
+}
